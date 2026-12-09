@@ -1,1 +1,3 @@
-{}
+{
+  "SCRCPY_LISTENS_ON_ALL_INTERFACES": false
+}
